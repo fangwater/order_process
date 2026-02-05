@@ -1,0 +1,5 @@
+*.parquet
+data/
+export_data/
+*.tgz
+*.tar.gz
